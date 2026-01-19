@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sqlite-taskmanager": {
+      "command": "node",
+      "args": [
+        "/Users/robbie/Tab/TabnineTaskDemo/taskmanager-mcp-servers/mcp-sqlite-server/index.js"
+      ]
+    }
+  }
+}

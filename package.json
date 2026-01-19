@@ -1,0 +1,30 @@
+{
+  "name": "taskmanager-mcp-servers",
+  "version": "1.0.0",
+  "description": "MCP (Model Context Protocol) servers for TaskManager application",
+  "private": true,
+  "workspaces": [
+    "mcp-sqlite-server",
+    "mcp-snyk-server"
+  ],
+  "scripts": {
+    "install:all": "npm install && npm install --workspaces",
+    "start:sqlite": "npm run start --workspace=mcp-sqlite-server",
+    "start:snyk": "npm run start --workspace=mcp-snyk-server",
+    "test:sqlite": "npm run test --workspace=mcp-sqlite-server",
+    "clean": "rm -rf node_modules mcp-*/node_modules"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sqlite",
+    "snyk",
+    "taskmanager"
+  ],
+  "author": "BrokkoliX",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BrokkoliX/taskmanager-mcp-servers.git"
+  }
+}
