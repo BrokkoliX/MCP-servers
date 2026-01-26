@@ -8,6 +8,7 @@ This repository contains MCP servers that provide enhanced functionality for the
 
 - **mcp-sqlite-server**: SQLite database interaction server for TaskManager
 - **mcp-snyk-server**: Snyk security scanning integration server
+- **mcp-atlassian-server**: Atlassian products integration (Jira & Confluence)
 
 ## Structure
 
@@ -18,6 +19,10 @@ taskmanager-mcp-servers/
 │   ├── package.json
 │   └── README.md
 ├── mcp-snyk-server/          # Snyk security MCP server
+│   ├── index.js
+│   ├── package.json
+│   └── README.md
+├── mcp-atlassian-server/     # Atlassian integration MCP server
 │   ├── index.js
 │   ├── package.json
 │   └── README.md
@@ -42,6 +47,9 @@ npm run start:sqlite
 
 # Start Snyk server
 npm run start:snyk
+
+# Start Atlassian server
+npm run start:atlassian
 ```
 
 ## Individual Server Documentation
@@ -50,6 +58,7 @@ Each MCP server has its own detailed documentation:
 
 - [SQLite Server Documentation](./mcp-sqlite-server/README.md)
 - [Snyk Server Documentation](./mcp-snyk-server/README.md)
+- [Atlassian Server Documentation](./mcp-atlassian-server/README.md)
 
 ## Configuration
 
@@ -75,6 +84,17 @@ Add to your `.tabnine/mcp_servers.json`:
       "env": {
         "SNYK_TOKEN": "your-snyk-token",
         "PROJECT_PATH": "/path/to/your/project"
+      }
+    },
+    "atlassian": {
+      "command": "node",
+      "args": [
+        "/path/to/taskmanager-mcp-servers/mcp-atlassian-server/index.js"
+      ],
+      "env": {
+        "ATLASSIAN_DOMAIN": "yourcompany.atlassian.net",
+        "ATLASSIAN_EMAIL": "your.email@company.com",
+        "ATLASSIAN_API_TOKEN": "your-api-token-here"
       }
     }
   }

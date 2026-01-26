@@ -5,13 +5,16 @@
   "private": true,
   "workspaces": [
     "mcp-sqlite-server",
-    "mcp-snyk-server"
+    "mcp-snyk-server",
+    "mcp-atlassian-server"
   ],
   "scripts": {
     "install:all": "npm install && npm install --workspaces",
     "start:sqlite": "npm run start --workspace=mcp-sqlite-server",
     "start:snyk": "npm run start --workspace=mcp-snyk-server",
+    "start:atlassian": "npm run start --workspace=mcp-atlassian-server",
     "test:sqlite": "npm run test --workspace=mcp-sqlite-server",
+    "test:atlassian": "npm run test --workspace=mcp-atlassian-server",
     "clean": "rm -rf node_modules mcp-*/node_modules"
   },
   "keywords": [
